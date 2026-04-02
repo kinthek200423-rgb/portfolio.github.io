@@ -1,0 +1,213 @@
+/* --- Global Styles --- */
+:root {
+    --text-color: #1a1a1a;
+    --link-color: #4a76ee;
+    --bg-color: #eeeff1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* --- Navigation --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.left {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.right a {
+    color: var(--text-color);
+    font-weight: 600;
+    margin-left: 20px;
+}
+
+.right a:last-child {
+    background: var(--text-color);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 50px;
+    gap: 40px;
+}
+
+.hero-section .text {
+    flex: 1;
+}
+
+.hero-section h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-links {
+    margin-top: 30px;
+}
+
+.hero-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid var(--link-color);
+    color: var(--link-color);
+    border-radius: 5px;
+    margin-right: 15px;
+    font-weight: 600;
+}
+
+.hero-links a:hover {
+    background: var(--link-color);
+    color: white;
+}
+
+.headshot img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Skills Section (ចំណុចដែលអ្នកចង់បាន) --- */
+.skills-section {
+    padding: 80px 50px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.skills-section h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.skills-desc {
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.cells-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.cells {
+    background: white;
+    padding: 25px;
+    width: 150px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.cells:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.cells img {
+    width: 60px; /* ទំហំរូបភាពស្មើគ្នាទាំងអស់ */
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.cells span {
+    font-weight: 700;
+    color: #444;
+}
+
+/* --- Testimony & Contact --- */
+.testimony-section, .contact-section {
+    padding: 80px 50px;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.person-details img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    background: var(--link-color);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .hero-section, .group {
+        flex-direction: column;
+        text-align: center;
+    }
+    .headshot img {
+        width: 250px;
+        height: 250px;
+    }
+}
